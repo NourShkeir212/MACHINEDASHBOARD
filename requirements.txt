@@ -1,0 +1,10 @@
+# Production Reporting Dashboard - run with:  streamlit run app.py
+streamlit>=1.50          # UI framework (uses width="stretch" and st.metric(border=True))
+pandas>=2.2              # data processing
+numpy>=1.26
+plotly>=6.1              # interactive charts; 6.1+ adds plotly.io.write_images (batch export)
+kaleido>=1.0             # Plotly -> PNG for the PDF. Needs Chrome/Chromium: run `plotly_get_chrome` once if none is installed
+fpdf2>=2.8               # PDF layout engine (import name: fpdf)
+uharfbuzz>=0.40          # optional: right-to-left / Arabic text shaping in the PDF
+xlsxwriter>=3.2          # styled Excel export engine
+openpyxl>=3.1            # reading .xlsx uploads
